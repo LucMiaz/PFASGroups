@@ -3,7 +3,9 @@
 All notable changes to PFASGroups (and its `HalogenGroups` entry point) are
 listed here, newest first. Versions follow [semantic versioning](https://semver.org/).
 
-## Unreleased
+## Version 3.4.7
+
+**Released:** 2026-11-12
 
 **Fixed**
 
@@ -11,11 +13,6 @@ listed here, newest first. Versions follow [semantic versioning](https://semver.
 
 - Group 88 "telomer methyl" counts the terminal carbon in `n_spacer` (F(CF2)nCH2CH3 has 2, an n:2 alcohol has 2 as with group 78). The SMARTS matched several atoms of the chain, which gave inconsistent values (1 for ethyl, 4 for propyl). `max_dist_from_comp` is 32 for this group so that alkyl chains longer than 16 carbons are measured in full. Known limit: a CH2CH2 bridge between two fluorinated chains is reported with 3 instead of 2.
 
-## Version 3.4.7
-
-**Released:** 2026-11-12
-
-**Fixed**
 
 - `PFASGroups.__version__` and `HalogenGroups.__version__` are read from the package metadata (they reported 3.2.0 and 3.1.0).
 - numpydoc headings in the `parse_smiles` / `parse_mols` docstrings (they rendered as plain text).
