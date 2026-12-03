@@ -9040,7 +9040,7 @@
     "componentSaturation": "per",
     "constraints": {},
     "compute": false,
-    "re_search": "telomer",
+    "re_search": "^telomer",
     "sorting": {
       "category": "telomer",
       "elements": "C",

@@ -3,6 +3,12 @@
 All notable changes to PFASGroups (and its `HalogenGroups` entry point) are
 listed here, newest first. Versions follow [semantic versioning](https://semver.org/).
 
+## Unreleased
+
+**Fixed**
+
+- The aggregate group 119 "telomers" only collects the telomer groups 77 to 118 (`re_search` is now `^telomer`). It also collected group 2 "OECD telomer alcohols", which has no linker, so 1H,1H-perfluoroalkan-1-ols were reported with an `n_spacer` of 0 instead of 1 and n:2 alcohols carried an extra component with an `n_spacer` of 0.
+
 ## Version 3.4.7
 
 **Released:** 2026-11-12
