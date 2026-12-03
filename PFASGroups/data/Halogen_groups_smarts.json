@@ -6202,10 +6202,10 @@
     "componentSmarts": null,
     "componentSaturation": "per",
     "linker_smarts": "[CH2X4]",
-    "max_dist_from_comp": 16,
+    "max_dist_from_comp": 32,
     "constraints": {},
     "smarts": {
-      "[C$(C[CH2][CH3,CH2!$(C([CH2])[CH2])])]": 1
+      "[CH2X4;$([CH2][CH3,CH2;!$(C([CH2])[CH2]);!$(C[#6][F,Cl,Br,I])]),$([CH2]([CH2])[CH2][#6][F,Cl,Br,I]),$([CH2]([#6][F,Cl,Br,I])[CH2][#6][F,Cl,Br,I])]": 1
     },
     "test": {
       "category": "telomer",

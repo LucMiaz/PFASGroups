@@ -9,6 +9,8 @@ listed here, newest first. Versions follow [semantic versioning](https://semver.
 
 - The aggregate group 119 "telomers" only collects the telomer groups 77 to 118 (`re_search` is now `^telomer`). It also collected group 2 "OECD telomer alcohols", which has no linker, so 1H,1H-perfluoroalkan-1-ols were reported with an `n_spacer` of 0 instead of 1 and n:2 alcohols carried an extra component with an `n_spacer` of 0.
 
+- Group 88 "telomer methyl" counts the terminal carbon in `n_spacer` (F(CF2)nCH2CH3 has 2, an n:2 alcohol has 2 as with group 78). The SMARTS matched several atoms of the chain, which gave inconsistent values (1 for ethyl, 4 for propyl). `max_dist_from_comp` is 32 for this group so that alkyl chains longer than 16 carbons are measured in full. Known limit: a CH2CH2 bridge between two fluorinated chains is reported with 3 instead of 2.
+
 ## Version 3.4.7
 
 **Released:** 2026-11-12
